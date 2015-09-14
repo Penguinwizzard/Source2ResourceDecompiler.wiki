@@ -20,7 +20,7 @@ In practice, those identifying files in Valve games in the Source 2 engine shoul
 <td><sup>0x00</sup></td>
 <td colspan=4>file length*</td>
 <td colspan=2>0x0C</td>
-<td colspan=2>type information</td>
+<td colspan=2>version num</td>
 </tr>
 <tr>
 <td><sup>0x08</sup></td>
