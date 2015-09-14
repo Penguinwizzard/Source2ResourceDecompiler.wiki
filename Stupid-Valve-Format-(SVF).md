@@ -8,23 +8,21 @@ In practice, those identifying files in Valve games in the Source 2 engine shoul
 
 # Binary Format
 ## Header
-(Don't look at how I formatted this too closely)
+(Don't look at how I formatted this too closely - GitHub is awful for wide tables)
 <table>
 <tr>
 <th>-</th>
 <td><sup>0x00</sup></td><td><sup>0x01</sup></td><td><sup>0x02</sup></td><td><sup>0x03</sup></td>
 <td><sup>0x04</sup></td><td><sup>0x05</sup></td><td><sup>0x06</sup></td><td><sup>0x07</sup></td>
-<td><sup>0x08</sup></td><td><sup>0x09</sup></td><td><sup>0x0A</sup></td><td><sup>0x0B</sup></td>
-<td><sup>0x0C</sup></td><td><sup>0x0D</sup></td><td><sup>0x0E</sup></td><td><sup>0x0F</sup></td>
 </tr>
 <tr>
 <td><sup>0x00</sup></td>
 <td colspan=4>file length*</td>
 <td colspan=4>unknown, usually 0x0C</td>
-<td colspan=4>unknown</td>
-<td colspan=4>number of lumps</td>
 </tr>
 <tr>
-<td><sup>0x10</sup></td>
+<td><sup>0x08</sup></td>
+<td colspan=4>unknown</td>
+<td colspan=4>number of lumps</td>
 </tr>
 </table>
