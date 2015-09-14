@@ -19,12 +19,12 @@ In practice, those identifying files in Valve games in the Source 2 engine shoul
 <tr>
 <td><sup>0x00</sup></td>
 <td colspan=4>file length*</td>
-<td colspan=4>unknown, usually 0x0C</td>
+<td colspan=2>0x0C</td>
+<td colspan=2>type information</td>
 </tr>
 <tr>
 <td><sup>0x08</sup></td>
-<td colspan=4>unknown, usually 0x08</td>
-<td colspan=4>number of lumps, *nl*</td>
+<td colspan=8>OFFSETCOUNT lumps</td>
 </tr>
 </table>
 Note that there is no magic number for this file format. The file length value, which is the first value in the file, is also often incorrect, so it shouldn't be depended upon for allocation purposes. What follows the file header is *nl* lump tag headers, formatted as follows:
